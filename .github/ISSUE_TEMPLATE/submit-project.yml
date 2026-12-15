@@ -1,0 +1,51 @@
+name: Submit or Claim a Project
+description: Suggest an open-source alternative or claim your listing as a maintainer
+title: "[Submit] <Project Name>"
+labels: ["submission"]
+body:
+  - type: input
+    id: repo_url
+    attributes:
+      label: GitHub Repository URL
+      placeholder: "https://github.com/owner/repo"
+    validations:
+      required: true
+  - type: input
+    id: replaces
+    attributes:
+      label: What closed-source tool does it replace?
+      placeholder: "e.g., Figma, CapCut, Photoshop, Gamma, ElevenLabs"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Photo, Design & UI Editors
+        - Video Editors, Shorts & AI Filmmaking
+        - Voice, Dubbing & Subtitles
+        - Presentations, PDF & AI Workspaces
+        - AI App Builders & Generative UI
+        - 3D, CAD & Game Creation
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: One-line factual description
+      placeholder: "Keep it under 120 characters."
+    validations:
+      required: true
+  - type: checkboxes
+    id: maintainer
+    attributes:
+      label: For Project Maintainers (Optional)
+      options:
+        - label: I am the maintainer of this repository
+        - label: I'm interested in free model API credits / launching a hosted cloud edition with revenue share (OpenClub)
+  - type: input
+    id: contact
+    attributes:
+      label: Maintainer Contact (Optional — Email or X handle)
+      placeholder: "founder@project.dev or @handle"
