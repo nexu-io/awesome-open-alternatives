@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="52" viewBox="0 0 250 52" role="img" aria-label="Backed by OpenClub">
+  <!-- Open Design canonical palette: #F5F5F5 near-white, #262626 ink hairline, #63FE13 corner handles only -->
+  <rect x="0.6" y="0.6" width="248.8" height="50.8" rx="8" fill="#F5F5F5" stroke="#262626" stroke-width="1"/>
+  <!-- Minimal status dot + label -->
+  <circle cx="19" cy="16.5" r="2.8" fill="#63FE13"/>
+  <text x="27" y="20" fill="#737373" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.1">BACKED BY</text>
+  <!-- Framed OpenClub editorial serif wordmark -->
+  <g transform="translate(15, 25)">
+    <rect x="1.5" y="1.5" width="114" height="19" fill="#FFFFFF" stroke="#262626" stroke-width="0.85"/>
+    <rect x="0" y="0" width="3.5" height="3.5" fill="#63FE13" stroke="#262626" stroke-width="0.65"/>
+    <rect x="113.5" y="0" width="3.5" height="3.5" fill="#63FE13" stroke="#262626" stroke-width="0.65"/>
+    <rect x="0" y="18.5" width="3.5" height="3.5" fill="#63FE13" stroke="#262626" stroke-width="0.65"/>
+    <rect x="113.5" y="18.5" width="3.5" height="3.5" fill="#63FE13" stroke="#262626" stroke-width="0.65"/>
+    <text x="58.5" y="15.5" text-anchor="middle" fill="#262626" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" font-weight="700" letter-spacing="0.2">OpenClub</text>
+  </g>
+  <!-- Right editorial tag -->
+  <text x="234" y="23" text-anchor="end" fill="#737373" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">OPEN-SOURCE</text>
+  <text x="234" y="36" text-anchor="end" fill="#262626" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">PUBLISHER</text>
+</svg>

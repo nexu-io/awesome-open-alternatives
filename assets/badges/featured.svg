@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="52" viewBox="0 0 250 52" role="img" aria-label="Featured on OpenClub">
+  <!-- Open Design canonical palette: #F5F5F5 near-white, #262626 ink hairline, #63FE13 corner handles only -->
+  <rect x="0.6" y="0.6" width="248.8" height="50.8" rx="8" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <!-- Left Figma selection box mark -->
+  <g transform="translate(16, 13)">
+    <rect x="2" y="2" width="22" height="22" fill="#FFFFFF" stroke="#262626" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="4" fill="#63FE13" stroke="#262626" stroke-width="0.75"/>
+    <rect x="22" y="0" width="4" height="4" fill="#63FE13" stroke="#262626" stroke-width="0.75"/>
+    <rect x="0" y="22" width="4" height="4" fill="#63FE13" stroke="#262626" stroke-width="0.75"/>
+    <rect x="22" y="22" width="4" height="4" fill="#63FE13" stroke="#262626" stroke-width="0.75"/>
+    <circle cx="13" cy="13" r="3" fill="#262626"/>
+  </g>
+  <!-- Two-line editorial hierarchy -->
+  <text x="54" y="20" fill="#737373" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.1">FEATURED ON</text>
+  <text x="54" y="39" fill="#262626" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" letter-spacing="0.1">OpenClub</text>
+  <!-- Subtle ink arrow -->
+  <path d="M224 22L229 26L224 30" fill="none" stroke="#262626" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
