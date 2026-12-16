@@ -36,6 +36,8 @@ def fetch_repo(full_name: str):
 def main():
     lines = README.read_text(encoding='utf-8').splitlines()
     updated = 0
+    total_stars = 0
+    total_projects = 0
     new_lines = []
 
     for line in lines:
@@ -43,10 +45,12 @@ def main():
         if not m:
             new_lines.append(line)
             continue
+        total_projects += 1
         title_md, full_name, replaces, ptype, lic, old_stars, desc = m.groups()
         try:
             data = fetch_repo(full_name)
             stars = int(data.get('stargazers_count') or 0)
+            total_stars += stars
             created_str = data.get('created_at') or ''
             created_dt = datetime.fromisoformat(created_str.replace('Z', '+00:00'))
             age_months = max(1.0, (NOW - created_dt).days / 30.4)
@@ -56,10 +60,25 @@ def main():
             updated += 1
         except Exception as e:
             print(f'[WARN] skip {full_name}: {e}')
+            s = old_stars.strip().lower()
+            if s.endswith('k'):
+                total_stars += int(float(s[:-1]) * 1000)
+            elif s.isdigit():
+                total_stars += int(s)
             new_lines.append(line)
 
-    README.write_text('\n'.join(new_lines) + '\n', encoding='utf-8')
-    print(f'Updated {updated} project rows in README.md.')
+    text = '\n'.join(new_lines) + '\n'
+    if total_stars >= 1_000_000:
+        stars_label = f'{total_stars / 1_000_000:.2f}M+'
+    else:
+        stars_label = f'{total_stars // 1000}k+'
+    text = re.sub(
+        r'⭐ <code>[^<]+</code> Combined GitHub Stars &nbsp;·&nbsp; <code>\d+</code> Curated Indie Projects',
+        f'⭐ <code>{stars_label}</code> Combined GitHub Stars &nbsp;·&nbsp; <code>{total_projects}</code> Curated Indie Projects',
+        text,
+    )
+    README.write_text(text, encoding='utf-8')
+    print(f'Updated {updated} rows | Total: {total_projects} projects, {total_stars:,} stars ({stars_label}).')
 
 
 if __name__ == '__main__':
