@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="assets/hero.jpg" alt="Awesome OpenX — Every Closed Giant Deserves an Open Twin (1.68M+ Combined GitHub Stars)" width="100%" />
+  <img src="assets/hero.jpg" alt="Awesome OpenX — Every Closed Giant Deserves an Open Twin (1.69M+ Combined GitHub Stars)" width="100%" />
 </p>
 
 <h3>⭐ <code>1.69M+</code> Combined GitHub Stars &nbsp;·&nbsp; <code>43</code> Curated Indie Projects &nbsp;·&nbsp; <code>$1,200+/yr</code> Saved vs. Closed SaaS</h3>
@@ -99,7 +99,7 @@
 | 🔥 **[Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video)** | InVideo / Short-Video SaaS | 💻 | Apache-2.0 | 30.8k | Fully automated AI short video generation engine. |
 | 🔥 **[AutoClip](https://github.com/zhouxiaoka/autoclip)** | OpusClip | 💻 | MIT | 23.7k | Local-first AI video clipping & MCP server with zero subscriptions. |
 | 🔥 **[Toonflow](https://github.com/HBAI-Ltd/Toonflow-app)** | AI Comic / Drama Studios | 💻 | MIT | 24.1k | Open-source AI short-drama and motion-comic platform with infinite canvas. |
-| 🔥 **[xiaobei](https://github.com/TeamWiseFlow/xiaobei)** | Self-Media Growth SaaS | 💻 | Check Repo | 8.8k | Open-source self-media content & customer acquisition AI agent for indie creators and OPCs. |
+| 🔥 **[xiaobei](https://github.com/TeamWiseFlow/xiaobei)** | Social Video & Growth SaaS | 🧩 | Check Repo | 8.8k | All-in-one AI content & growth agent for solo founders and SMBs: short videos, voiceovers, posters, decks, and multi-platform publishing. |
 | **[React Video Editor](https://github.com/openvideodev/react-video-editor)** | Canva Video / CapCut Web | 💻 | Check Repo | 1.8k | Online React video editor powered by Remotion. |
 | **[VideoEditor Copilot](https://github.com/trykimu/videoeditor)** | Descript | 💻 | Check Repo | 2.3k | Creative copilot for AI-assisted video editing. |
 | **[Video Watermark Remover](https://github.com/xuliang2024/video-watermark-remover)** | HitPaw / Watermark SaaS | 💻 | Apache-2.0 | 1.1k | AI batch video watermark and hardcoded subtitle remover. |
@@ -164,7 +164,7 @@ Built an open-source tool, but don't want to spend months building **cloud hosti
 - **Creator-Friendly Revenue Share** — Earn recurring net-margin revenue share without selling your IP.
 - **Free Model Credits & Distribution** — Get multimodal API credits and featured placement across our global directory.
 
-👉 **Read the full Partner Handbook**: **[English](https://joyjoy1203.github.io/awesome-open-alternatives/?lang=en)** · **[中文](https://joyjoy1203.github.io/awesome-open-alternatives/)** · **[日本語](https://joyjoy1203.github.io/awesome-open-alternatives/?lang=ja)**
+👉 **Read the full Partner Handbook**: **[English](https://nexu-io.github.io/awesome-openX/?lang=en)** · **[中文](https://nexu-io.github.io/awesome-openX/)** · **[日本語](https://nexu-io.github.io/awesome-openX/?lang=ja)**
 
 👉 *Ready to claim your listing, request free API credits, or explore a hosted cloud edition? **[Fill out the 30-sec Maintainer Form](https://docs.google.com/forms/d/e/1FAIpQLSeEQtlQxJ0NCO02kWQfzsFJFTjNXmskWcmrKlS_Rk0Ui_fIWQ/viewform)** (private) or [open a GitHub Issue](.github/ISSUE_TEMPLATE/submit-project.yml).*
 
