@@ -3,12 +3,14 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.jpg" />
-  <img src="assets/banner-light.jpg" alt="Awesome Open Alternatives — Reverse Everything" width="100%" />
+  <img src="assets/banner-light.jpg" alt="Awesome Open X — Reverse Everything" width="100%" />
 </picture>
 
 <br />
 
-**OpenClub — Awesome Open Alternatives.** *Every closed giant deserves an open twin.*
+<h3>⭐ <code>1.54M+</code> Combined GitHub Stars &nbsp;·&nbsp; <code>39</code> Curated Indie Projects &nbsp;·&nbsp; <code>5</code> Categories</h3>
+
+**Awesome Open X (by OpenClub)** — *Every closed giant deserves an open twin.*
 
 An actively curated directory of indie & community open-source alternatives to Photoshop, Figma, CapCut, ElevenLabs, Gamma, and more — focused on independent creators and small teams, not corporate demos.
 
@@ -138,18 +140,18 @@ Add a clean badge to your repository README to let users discover your listing o
 
 ```markdown
 <!-- Featured on OpenClub -->
-<a href="https://github.com/nexu-io/awesome-open-alternatives">
-  <img src="https://raw.githubusercontent.com/nexu-io/awesome-open-alternatives/main/assets/badges/featured.svg" alt="Featured on OpenClub" />
+<a href="https://github.com/nexu-io/awesome-open-x">
+  <img src="https://raw.githubusercontent.com/nexu-io/awesome-open-x/main/assets/badges/featured.svg" alt="Featured on OpenClub" />
 </a>
 
 <!-- Backed by OpenClub (for sponsored / grant projects) -->
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSeEQtlQxJ0NCO02kWQfzsFJFTjNXmskWcmrKlS_Rk0Ui_fIWQ/viewform">
-  <img src="https://raw.githubusercontent.com/nexu-io/awesome-open-alternatives/main/assets/badges/backed.svg" alt="Backed by OpenClub" />
+  <img src="https://raw.githubusercontent.com/nexu-io/awesome-open-x/main/assets/badges/backed.svg" alt="Backed by OpenClub" />
 </a>
 
 <!-- Try in Cloud (for 1-click hosted OpenClub editions) -->
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSeEQtlQxJ0NCO02kWQfzsFJFTjNXmskWcmrKlS_Rk0Ui_fIWQ/viewform">
-  <img src="https://raw.githubusercontent.com/nexu-io/awesome-open-alternatives/main/assets/badges/try-in-cloud.svg" alt="Try in Cloud on OpenClub" />
+  <img src="https://raw.githubusercontent.com/nexu-io/awesome-open-x/main/assets/badges/try-in-cloud.svg" alt="Try in Cloud on OpenClub" />
 </a>
 ```
 
