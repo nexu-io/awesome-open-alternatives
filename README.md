@@ -138,18 +138,18 @@ Add a clean badge to your repository README to let users discover your listing o
 
 ```markdown
 <!-- Featured on OpenClub -->
-<a href="https://github.com/nexu-io/openclub">
-  <img src="https://raw.githubusercontent.com/nexu-io/openclub/main/assets/badges/featured.svg" alt="Featured on OpenClub" />
+<a href="https://github.com/nexu-io/awesome-open-alternatives">
+  <img src="https://raw.githubusercontent.com/nexu-io/awesome-open-alternatives/main/assets/badges/featured.svg" alt="Featured on OpenClub" />
 </a>
 
 <!-- Backed by OpenClub (for sponsored / grant projects) -->
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSeEQtlQxJ0NCO02kWQfzsFJFTjNXmskWcmrKlS_Rk0Ui_fIWQ/viewform">
-  <img src="https://raw.githubusercontent.com/nexu-io/openclub/main/assets/badges/backed.svg" alt="Backed by OpenClub" />
+  <img src="https://raw.githubusercontent.com/nexu-io/awesome-open-alternatives/main/assets/badges/backed.svg" alt="Backed by OpenClub" />
 </a>
 
 <!-- Try in Cloud (for 1-click hosted OpenClub editions) -->
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSeEQtlQxJ0NCO02kWQfzsFJFTjNXmskWcmrKlS_Rk0Ui_fIWQ/viewform">
-  <img src="https://raw.githubusercontent.com/nexu-io/openclub/main/assets/badges/try-in-cloud.svg" alt="Try in Cloud on OpenClub" />
+  <img src="https://raw.githubusercontent.com/nexu-io/awesome-open-alternatives/main/assets/badges/try-in-cloud.svg" alt="Try in Cloud on OpenClub" />
 </a>
 ```
 
