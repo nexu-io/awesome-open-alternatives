@@ -14,7 +14,7 @@
 
 An actively curated directory of indie & community open-source alternatives to Photoshop, Figma, CapCut, ElevenLabs, Gamma, and more — focused on independent creators and small teams, not corporate demos.
 
-[Design & UI](#-design--ui) · [Video & Shorts](#-video--shorts) · [Voice & Subtitles](#️-voice--subtitles) · [Slides & App Builders](#-slides--app-builders) · [Games](#-games) · [Partner Handbook](https://nexu-io.github.io/awesome-open-x/?lang=en) · [Submit](CONTRIBUTING.md)
+[Design & UI](#-design--ui) · [Video & Shorts](#-video--shorts) · [Voice & Subtitles](#️-voice--subtitles) · [Slides & App Builders](#-slides--app-builders) · [Games](#-games) · [Partner Handbook](https://nexu-io.github.io/awesome-openX/?lang=en) · [Submit](CONTRIBUTING.md)
 
 </div>
 
@@ -127,7 +127,7 @@ Built an open-source tool, but don't want to spend months building **cloud hosti
 - **Creator-Friendly Revenue Share** — Earn recurring net-margin revenue share without selling your IP.
 - **Free Model Credits & Distribution** — Get multimodal API credits and featured placement across our global directory.
 
-👉 **Read the full Partner Handbook**: **[English](https://nexu-io.github.io/awesome-open-x/?lang=en)** · **[中文](https://nexu-io.github.io/awesome-open-x/)** · **[日本語](https://nexu-io.github.io/awesome-open-x/?lang=ja)**
+👉 **Read the full Partner Handbook**: **[English](https://nexu-io.github.io/awesome-openX/?lang=en)** · **[中文](https://nexu-io.github.io/awesome-openX/)** · **[日本語](https://nexu-io.github.io/awesome-openX/?lang=ja)**
 
 👉 *Ready to claim your listing, request free API credits, or explore a hosted cloud edition? **[Fill out the 30-sec Maintainer Form](https://docs.google.com/forms/d/e/1FAIpQLSeEQtlQxJ0NCO02kWQfzsFJFTjNXmskWcmrKlS_Rk0Ui_fIWQ/viewform)** (private) or [open a GitHub Issue](.github/ISSUE_TEMPLATE/submit-project.yml).*
 
