@@ -8,13 +8,13 @@
 
 <br />
 
-<h3>⭐ <code>1.54M+</code> Combined GitHub Stars &nbsp;·&nbsp; <code>39</code> Curated Indie Projects &nbsp;·&nbsp; <code>5</code> Categories</h3>
+<h3>⭐ <code>1.68M+</code> Combined GitHub Stars &nbsp;·&nbsp; <code>42</code> Curated Indie Projects &nbsp;·&nbsp; <code>5</code> Categories</h3>
 
 **Awesome Open X (by OpenClub)** — *Every closed giant deserves an open twin.*
 
 An actively curated directory of indie & community open-source alternatives to Photoshop, Figma, CapCut, ElevenLabs, Gamma, and more — focused on independent creators and small teams, not corporate demos.
 
-[Design & UI](#-design--ui) · [Video & Shorts](#-video--shorts) · [Voice & Subtitles](#️-voice--subtitles) · [Slides & App Builders](#-slides--app-builders) · [Games](#-games) · [Partner Handbook](https://leaf.nexu.space/p/openclub-handbook-20261214?lang=en) · [Submit](CONTRIBUTING.md)
+[Design & UI](#-design--ui) · [Video & Shorts](#-video--shorts) · [Voice & Subtitles](#️-voice--subtitles) · [Slides & App Builders](#-slides--app-builders) · [Games](#-games) · [Partner Handbook](https://joyjoy1203.github.io/awesome-open-alternatives/?lang=en) · [Submit](CONTRIBUTING.md)
 
 </div>
 
@@ -41,6 +41,7 @@ An actively curated directory of indie & community open-source alternatives to P
 | **[tweakcn](https://github.com/jnsahaj/tweakcn)** | Paid Theme Builders | 💻 | Apache-2.0 | 10.6k | Visual no-code theme editor for `shadcn/ui` components. |
 | 🔥 **[UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** | Paid UI Design Kits | 🧩 | MIT | 162.0k | AI skill providing design intelligence for building professional UI/UX across platforms. |
 | 🔥 **[Taste Skill](https://github.com/Leonxlnx/taste-skill)** | Generic AI Builders | 🧩 | MIT | 127.8k | Gives coding agents real art direction, visual references, and browser QA checks. |
+| 🔥 **[Impeccable](https://github.com/pbakaus/impeccable)** | Generic AI Design | 🧩 | MIT | 124.8k | The design vocabulary for your coding agent — steer UI output with real craft and polish. |
 | 🔥 **[Hallmark](https://github.com/Nutlope/hallmark)** | Generic AI UI | 🧩 | MIT | 69.1k | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
 | 🔥 **[Huashu Design](https://github.com/alchaincyf/huashu-design)** | Canva / Gamma | 🧩 | MIT | 32.1k | One-prompt deliverables inside agents: prototypes, posters, slides, and infographics. |
 | 🔥 **[Baoyu Skills](https://github.com/JimLiu/baoyu-skills)** | Canva / Infographic Tools | 🧩 | MIT | 28.0k | Curated creative AI agent skills for infographics, visual posts, and editorial workflows. |
@@ -81,10 +82,12 @@ An actively curated directory of indie & community open-source alternatives to P
 | 🔥 **[VoiceStudio](https://github.com/debpalash/VoiceStudio)** | ElevenLabs | 💻 | AGPL-3.0 | 125.5k | Fully local ElevenLabs alternative for voice cloning, voice design, and dubbing. |
 | 🔥 **[Voicebox](https://github.com/jamiepine/voicebox)** | ElevenLabs | 💻 | MIT | 62.5k | Open-source AI voice studio: clone, dictate, and create. |
 | **[VideoLingo](https://github.com/Huanshere/VideoLingo)** | HeyGen Dubbing / Rask AI | 💻 | Apache-2.0 | 19.6k | Netflix-level subtitle cutting, translation, alignment, and automated AI dubbing. |
+| **[pyVideoTrans](https://github.com/jianchang512/pyvideotrans)** | HeyGen Dubbing / Rask AI | 💻 | GPL-3.0 | 16.0k | End-to-end open-source video translation, voice dubbing, and subtitle synthesis tool. |
 | **[VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner)** | Submagic / Captions | 💻 | GPL-3.0 | 16.8k | LLM-powered end-to-end subtitle generation, correction, and translation desktop app. |
 | **[SmartSub](https://github.com/buxuku/SmartSub)** | Submagic | 💻 | MIT | 6.3k | Cross-platform desktop tool for speech-to-subtitle, translation, dubbing, and burning. |
 | **[Subtitle Translator](https://github.com/rockbenben/subtitle-translator)** | Paid Subtitle Tools | 💻 | MIT | 1.2k | Translate entire seasons of `.srt`/`.ass` subtitles across 130+ languages via 28 LLM providers. |
 | **[SRT Whiteboard Animation](https://github.com/geeklee/srt-whiteboard-animation)** | VideoScribe / Doodly | 🧩 | MIT | 6.1k | Turn SRT subtitles into streaming hand-drawn whiteboard explainer animations. |
+| **[Native Subtitle Quote](https://github.com/chengyi-ai/native-subtitle-quote-image)** | Manual Subtitle Collages | 🧩 | MIT | 3.0k | Agent skill for pixel-accurate video frame extraction and stitched subtitle quote images. |
 
 ---
 
@@ -124,7 +127,7 @@ Built an open-source tool, but don't want to spend months building **cloud hosti
 - **Creator-Friendly Revenue Share** — Earn recurring net-margin revenue share without selling your IP.
 - **Free Model Credits & Distribution** — Get multimodal API credits and featured placement across our global directory.
 
-👉 **Read the full Partner Handbook**: **[English](https://leaf.nexu.space/p/openclub-handbook-20261214?lang=en)** · **[中文](https://leaf.nexu.space/p/openclub-handbook-20261214)** · **[日本語](https://leaf.nexu.space/p/openclub-handbook-20261214?lang=ja)**
+👉 **Read the full Partner Handbook**: **[English](https://joyjoy1203.github.io/awesome-open-alternatives/?lang=en)** · **[中文](https://joyjoy1203.github.io/awesome-open-alternatives/)** · **[日本語](https://joyjoy1203.github.io/awesome-open-alternatives/?lang=ja)**
 
 👉 *Ready to claim your listing, request free API credits, or explore a hosted cloud edition? **[Fill out the 30-sec Maintainer Form](https://docs.google.com/forms/d/e/1FAIpQLSeEQtlQxJ0NCO02kWQfzsFJFTjNXmskWcmrKlS_Rk0Ui_fIWQ/viewform)** (private) or [open a GitHub Issue](.github/ISSUE_TEMPLATE/submit-project.yml).*
 
