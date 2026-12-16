@@ -1,22 +1,58 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.jpg" />
-  <img src="assets/banner-light.jpg" alt="Awesome Open X — Reverse Everything" width="100%" />
-</picture>
+<p align="center">
+  <img src="assets/hero.jpg" alt="Awesome OpenX — Every Closed Giant Deserves an Open Twin (1.68M+ Combined GitHub Stars)" width="100%" />
+</p>
 
-<br />
+<h3>⭐ <code>1.68M+</code> Combined GitHub Stars &nbsp;·&nbsp; <code>42</code> Curated Indie Projects &nbsp;·&nbsp; <code>$1,200+/yr</code> Saved vs. Closed SaaS</h3>
 
-<h3>⭐ <code>1.69M+</code> Combined GitHub Stars &nbsp;·&nbsp; <code>43</code> Curated Indie Projects &nbsp;·&nbsp; <code>5</code> Categories</h3>
+**Awesome OpenX (by OpenClub & OpenDesign)** — *Every closed giant deserves an open twin.*
 
-**Awesome Open X (by OpenClub)** — *Every closed giant deserves an open twin.*
+- **For Creators & Teams**: Break free from stacked $30/mo paywalls across Figma, CapCut, ElevenLabs, Gamma, and Miro — discover the sharpest actively maintained indie open-source twins in one place.
+- **For Indie Open-Source Maintainers**: Open source shouldn't mean burning out for free. Claim your listing to get **2 months free Pro**, unlock **$300–$1,000 in free multimodal API credits**, or launch a zero-dev 1-click cloud edition with **20%–35% net revenue share** (keeping your code & community 100% yours).
 
-An actively curated directory of indie & community open-source alternatives to Photoshop, Figma, CapCut, ElevenLabs, Gamma, and more — focused on independent creators and small teams, not corporate demos.
-
-[Design & UI](#-design--ui) · [Video & Shorts](#-video--shorts) · [Voice & Subtitles](#️-voice--subtitles) · [Slides & App Builders](#-slides--app-builders) · [Games](#-games) · [Partner Handbook](https://nexu-io.github.io/awesome-openX/?lang=en) · [Submit](CONTRIBUTING.md)
+[Design & UI](#-design--ui) · [Video & Shorts](#-video--shorts) · [Voice & Subtitles](#️-voice--subtitles) · [Slides & App Builders](#-slides--app-builders) · [Games](#-games) · [Partner Handbook](https://leaf.nexu.space/p/openclub-handbook-20261214?lang=en) · [Submit](CONTRIBUTING.md)
 
 </div>
+
+---
+
+## ✨ Ecosystem Showcase
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/nexu-io/open-design">
+        <img src="https://raw.githubusercontent.com/nexu-io/open-design/main/docs/assets/readme-hero-design-agent.webp" alt="Open Design" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/nexu-io/open-design">Open Design</a></strong> — Collaborative AI Design Workspace (Figma / Canva Twin)
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/nexu-io/opengame">
+        <img src="https://raw.githubusercontent.com/nexu-io/opengame/main/docs/readme/opengame-hero.webp" alt="OpenGame" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/nexu-io/opengame">OpenGame</a></strong> — Open-Source Super Game Agent & Studio
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/nexu-io/opendesign-tv">
+        <img src="https://raw.githubusercontent.com/nexu-io/opendesign-tv/main/docs/assets/readme/opentv-hero.webp" alt="OpenDesign TV" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/nexu-io/opendesign-tv">OpenDesign TV</a></strong> — Open AI Short-Drama & Video Studio
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/nexu-io/codex-slides">
+        <img src="https://raw.githubusercontent.com/nexu-io/codex-slides/master/docs/assets/readme/hero.png" alt="Codex Slides" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/nexu-io/codex-slides">Codex Slides</a></strong> — Open-Source AI Slide Studio (Gamma Twin)
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -63,7 +99,6 @@ An actively curated directory of indie & community open-source alternatives to P
 | 🔥 **[Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video)** | InVideo / Short-Video SaaS | 💻 | Apache-2.0 | 30.8k | Fully automated AI short video generation engine. |
 | 🔥 **[AutoClip](https://github.com/zhouxiaoka/autoclip)** | OpusClip | 💻 | MIT | 23.7k | Local-first AI video clipping & MCP server with zero subscriptions. |
 | 🔥 **[Toonflow](https://github.com/HBAI-Ltd/Toonflow-app)** | AI Comic / Drama Studios | 💻 | MIT | 24.1k | Open-source AI short-drama and motion-comic platform with infinite canvas. |
-| 🔥 **[xiaobei](https://github.com/TeamWiseFlow/xiaobei)** | Social Video & Growth SaaS | 🧩 | Check Repo | 8.8k | All-in-one AI content & growth agent for solo founders and SMBs: short videos, voiceovers, posters, decks, and multi-platform publishing. |
 | **[React Video Editor](https://github.com/openvideodev/react-video-editor)** | Canva Video / CapCut Web | 💻 | Check Repo | 1.8k | Online React video editor powered by Remotion. |
 | **[VideoEditor Copilot](https://github.com/trykimu/videoeditor)** | Descript | 💻 | Check Repo | 2.3k | Creative copilot for AI-assisted video editing. |
 | **[Video Watermark Remover](https://github.com/xuliang2024/video-watermark-remover)** | HitPaw / Watermark SaaS | 💻 | Apache-2.0 | 1.1k | AI batch video watermark and hardcoded subtitle remover. |
@@ -128,7 +163,7 @@ Built an open-source tool, but don't want to spend months building **cloud hosti
 - **Creator-Friendly Revenue Share** — Earn recurring net-margin revenue share without selling your IP.
 - **Free Model Credits & Distribution** — Get multimodal API credits and featured placement across our global directory.
 
-👉 **Read the full Partner Handbook**: **[English](https://nexu-io.github.io/awesome-openX/?lang=en)** · **[中文](https://nexu-io.github.io/awesome-openX/)** · **[日本語](https://nexu-io.github.io/awesome-openX/?lang=ja)**
+👉 **Read the full Partner Handbook**: **[English](https://joyjoy1203.github.io/awesome-open-alternatives/?lang=en)** · **[中文](https://joyjoy1203.github.io/awesome-open-alternatives/)** · **[日本語](https://joyjoy1203.github.io/awesome-open-alternatives/?lang=ja)**
 
 👉 *Ready to claim your listing, request free API credits, or explore a hosted cloud edition? **[Fill out the 30-sec Maintainer Form](https://docs.google.com/forms/d/e/1FAIpQLSeEQtlQxJ0NCO02kWQfzsFJFTjNXmskWcmrKlS_Rk0Ui_fIWQ/viewform)** (private) or [open a GitHub Issue](.github/ISSUE_TEMPLATE/submit-project.yml).*
 
@@ -144,18 +179,18 @@ Add a clean badge to your repository README to let users discover your listing o
 
 ```markdown
 <!-- Featured on OpenClub -->
-<a href="https://github.com/nexu-io/awesome-open-x">
-  <img src="https://raw.githubusercontent.com/nexu-io/awesome-open-x/main/assets/badges/featured.svg" alt="Featured on OpenClub" />
+<a href="https://github.com/nexu-io/awesome-openX">
+  <img src="https://raw.githubusercontent.com/nexu-io/awesome-openX/main/assets/badges/featured.svg" alt="Featured on OpenClub" />
 </a>
 
 <!-- Backed by OpenClub (for sponsored / grant projects) -->
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSeEQtlQxJ0NCO02kWQfzsFJFTjNXmskWcmrKlS_Rk0Ui_fIWQ/viewform">
-  <img src="https://raw.githubusercontent.com/nexu-io/awesome-open-x/main/assets/badges/backed.svg" alt="Backed by OpenClub" />
+  <img src="https://raw.githubusercontent.com/nexu-io/awesome-openX/main/assets/badges/backed.svg" alt="Backed by OpenClub" />
 </a>
 
 <!-- Try in Cloud (for 1-click hosted OpenClub editions) -->
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSeEQtlQxJ0NCO02kWQfzsFJFTjNXmskWcmrKlS_Rk0Ui_fIWQ/viewform">
-  <img src="https://raw.githubusercontent.com/nexu-io/awesome-open-x/main/assets/badges/try-in-cloud.svg" alt="Try in Cloud on OpenClub" />
+  <img src="https://raw.githubusercontent.com/nexu-io/awesome-openX/main/assets/badges/try-in-cloud.svg" alt="Try in Cloud on OpenClub" />
 </a>
 ```
 
