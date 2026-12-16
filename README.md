@@ -8,7 +8,7 @@
 
 <br />
 
-<h3>⭐ <code>1.68M+</code> Combined GitHub Stars &nbsp;·&nbsp; <code>42</code> Curated Indie Projects &nbsp;·&nbsp; <code>5</code> Categories</h3>
+<h3>⭐ <code>1.69M+</code> Combined GitHub Stars &nbsp;·&nbsp; <code>43</code> Curated Indie Projects &nbsp;·&nbsp; <code>5</code> Categories</h3>
 
 **Awesome Open X (by OpenClub)** — *Every closed giant deserves an open twin.*
 
@@ -63,6 +63,7 @@ An actively curated directory of indie & community open-source alternatives to P
 | 🔥 **[Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video)** | InVideo / Short-Video SaaS | 💻 | Apache-2.0 | 30.8k | Fully automated AI short video generation engine. |
 | 🔥 **[AutoClip](https://github.com/zhouxiaoka/autoclip)** | OpusClip | 💻 | MIT | 23.7k | Local-first AI video clipping & MCP server with zero subscriptions. |
 | 🔥 **[Toonflow](https://github.com/HBAI-Ltd/Toonflow-app)** | AI Comic / Drama Studios | 💻 | MIT | 24.1k | Open-source AI short-drama and motion-comic platform with infinite canvas. |
+| 🔥 **[xiaobei](https://github.com/TeamWiseFlow/xiaobei)** | Social Video & Growth SaaS | 🧩 | Check Repo | 8.8k | All-in-one AI content & growth agent for solo founders and SMBs: short videos, voiceovers, posters, decks, and multi-platform publishing. |
 | **[React Video Editor](https://github.com/openvideodev/react-video-editor)** | Canva Video / CapCut Web | 💻 | Check Repo | 1.8k | Online React video editor powered by Remotion. |
 | **[VideoEditor Copilot](https://github.com/trykimu/videoeditor)** | Descript | 💻 | Check Repo | 2.3k | Creative copilot for AI-assisted video editing. |
 | **[Video Watermark Remover](https://github.com/xuliang2024/video-watermark-remover)** | HitPaw / Watermark SaaS | 💻 | Apache-2.0 | 1.1k | AI batch video watermark and hardcoded subtitle remover. |
