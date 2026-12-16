@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpenClub — Open-Source AI Publisher &amp; Partner Handbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f5f5f5;
+      --surface: #ffffff;
+      --surface-subtle: #fafafa;
+      --ink: #111111;
+      --ink-2: #262626;
+      --muted: #666666;
+      --muted-2: #8a8a8a;
+      --line: #e5e5e5;
+      --line-strong: #d4d4d4;
+      --acid: #63fe13;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans', 'Hiragino Sans GB', 'Yu Gothic', 'Microsoft YaHei', sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      min-height: 100vh;
+      background-color: var(--bg);
+      background-image: radial-gradient(#d8d8d8 1px, transparent 1px);
+      background-size: 24px 24px;
+      line-height: 1.65;
+    }
+
+    /* Sticky Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(245, 245, 245, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand-mark {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .logo-box {
+      position: relative;
+      width: 26px;
+      height: 26px;
+      border: 1.5px solid var(--ink-2);
+      background: var(--surface);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: -0.04em;
+    }
+
+    .logo-box::after {
+      content: "";
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: var(--acid);
+      border: 1px solid var(--ink-2);
+      right: -3.5px;
+      bottom: -3.5px;
+    }
+
+    .brand-title { font-weight: 600; font-size: 15px; letter-spacing: -0.02em; }
+    .brand-meta {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--muted-2);
+      border-left: 1px solid var(--line-strong);
+      padding-left: 10px;
+    }
+
+    .controls { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      padding: 2px;
+    }
+
+    .lang-switch button {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      padding: 5px 10px;
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-switch button:hover { color: var(--ink); }
+
+    .lang-switch button.active {
+      background: var(--ink);
+      color: #ffffff;
+    }
+
+    .contact-email {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--muted);
+      text-decoration: none;
+      border-bottom: 1px dashed var(--line-strong);
+      padding-bottom: 1px;
+    }
+
+    .contact-email:hover {
+      color: var(--ink);
+      border-bottom-color: var(--ink);
+    }
+
+    .inline-link {
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1.5px solid var(--acid);
+      padding-bottom: 1px;
+    }
+
+    .inline-link:hover {
+      border-bottom-color: var(--ink);
+    }
+
+    /* Page Shell with Sticky Left Mini-Nav */
+    .page-shell {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 36px 24px 96px;
+      display: grid;
+      grid-template-columns: 168px minmax(0, 1fr);
+      gap: 36px;
+      align-items: start;
+    }
+
+    .side-nav {
+      position: sticky;
+      top: 84px;
+      padding-top: 4px;
+    }
+
+    .side-nav-title {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--muted-2);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      padding-left: 12px;
+    }
+
+    .side-nav-list {
+      list-style: none;
+      border-left: 1px solid var(--line-strong);
+    }
+
+    .side-nav-list a {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      padding: 7px 0 7px 12px;
+      margin-left: -1px;
+      border-left: 2px solid transparent;
+      text-decoration: none;
+      font-size: 13px;
+      color: var(--muted);
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .side-nav-list a .sn {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--muted-2);
+      flex-shrink: 0;
+    }
+
+    .side-nav-list a:hover {
+      color: var(--ink);
+    }
+
+    .side-nav-list a.active {
+      color: var(--ink);
+      font-weight: 600;
+      border-left-color: var(--acid);
+    }
+
+    .side-nav-list a.active .sn {
+      color: var(--ink);
+    }
+
+    .container {
+      min-width: 0;
+    }
+
+    /* Figma-style Selection Bounding Box (Open Design canonical accent) */
+    .selection-frame {
+      position: relative;
+      display: inline-block;
+      border: 1.5px solid var(--acid);
+      padding: 4px 14px 6px;
+      background: rgba(255, 255, 255, 0.8);
+    }
+
+    .selection-frame .handle {
+      position: absolute;
+      width: 7px;
+      height: 7px;
+      background: #ffffff;
+      border: 1.5px solid var(--acid);
+    }
+    .selection-frame .h-tl { top: -4px; left: -4px; }
+    .selection-frame .h-tr { top: -4px; right: -4px; }
+    .selection-frame .h-bl { bottom: -4px; left: -4px; }
+    .selection-frame .h-br { bottom: -4px; right: -4px; }
+
+    .selection-tag {
+      position: absolute;
+      top: -22px;
+      left: -1px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 500;
+      color: var(--ink);
+      background: var(--acid);
+      padding: 1px 6px;
+      letter-spacing: 0.02em;
+    }
+
+    .acid-dot {
+      width: 7px;
+      height: 7px;
+      background: var(--acid);
+      border: 1px solid var(--ink-2);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 56px 48px 48px;
+      position: relative;
+      margin-bottom: 28px;
+    }
+
+    .hero-coords {
+      position: absolute;
+      top: 16px;
+      right: 20px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--muted-2);
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 4.4vw, 50px);
+      line-height: 1.18;
+      letter-spacing: -0.03em;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 22px;
+    }
+
+    .hero-lead {
+      font-size: 17px;
+      color: var(--ink-2);
+      max-width: 780px;
+      line-height: 1.75;
+      margin-bottom: 30px;
+    }
+
+    .hero-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+
+    .btn-primary {
+      background: var(--ink);
+      color: #ffffff;
+      border: 1px solid var(--ink);
+      padding: 11px 20px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-primary:hover { background: #2b2b2b; }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--line-strong);
+      padding: 11px 20px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-secondary:hover { border-color: var(--ink); }
+
+    /* Sections */
+    .section { margin-top: 44px; }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .section-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted-2);
+      margin-right: 10px;
+    }
+
+    .section-title { font-size: 20px; font-weight: 600; letter-spacing: -0.02em; }
+    .section-sub { font-family: var(--font-mono); font-size: 12px; color: var(--muted-2); }
+
+    /* Grids & Cards */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 24px;
+    }
+
+    .card-recommended {
+      background: #f6fbf2;
+      border-color: #dce8d4;
+    }
+
+    .rec-tag {
+      margin-left: auto;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 500;
+      color: var(--ink-2);
+      background: #eaf7df;
+      border: 1px solid #cde4bd;
+      padding: 1px 7px;
+      letter-spacing: 0.02em;
+    }
+
+    .card-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--muted-2);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .card h3 {
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+
+    .card p { font-size: 14px; color: var(--muted); line-height: 1.7; }
+
+    .card ul {
+      margin-top: 12px;
+      padding-left: 18px;
+      color: var(--ink-2);
+      font-size: 13.5px;
+      line-height: 1.7;
+    }
+    .card ul li { margin-bottom: 7px; }
+
+    .card-divider {
+      height: 1px;
+      background: var(--line);
+      margin: 16px 0;
+    }
+
+    .metric-pill {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--line-strong);
+      padding: 3px 8px;
+      margin-top: 6px;
+      color: var(--ink);
+    }
+
+    /* Proof Strip */
+    .proof-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .proof-item {
+      background: var(--surface-subtle);
+      border: 1px solid var(--line);
+      padding: 20px 22px;
+    }
+
+    .proof-num {
+      font-family: var(--font-mono);
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 4px;
+      letter-spacing: -0.02em;
+    }
+
+    .proof-desc { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+    /* Founder Letter */
+    .letter {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 40px 44px;
+      max-width: 860px;
+    }
+
+    .letter h3 {
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+
+    .letter p {
+      font-size: 15px;
+      color: var(--ink-2);
+      line-height: 1.85;
+      margin-bottom: 16px;
+    }
+
+    .letter ol {
+      margin: 12px 0 20px 20px;
+      color: var(--ink-2);
+      font-size: 15px;
+      line-height: 1.85;
+    }
+
+    .letter ol li { margin-bottom: 10px; }
+
+    .letter .sig {
+      margin-top: 22px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* Tables */
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      overflow-x: auto;
+    }
+
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+
+    th, td {
+      text-align: left;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+
+    th {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--muted);
+      background: var(--surface-subtle);
+    }
+
+    tr:last-child td { border-bottom: none; }
+    td strong { color: var(--ink); font-weight: 600; }
+
+    .table-note {
+      font-size: 12.5px;
+      color: var(--muted-2);
+      padding: 12px 16px;
+      background: var(--surface-subtle);
+      border-top: 1px solid var(--line);
+    }
+
+    /* Steps */
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 22px;
+    }
+
+    .step-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .step-card h4 { font-size: 15px; font-weight: 600; margin-bottom: 8px; }
+    .step-card p { font-size: 13.5px; color: var(--muted); line-height: 1.65; }
+
+    /* FAQ */
+    .faq-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 22px 24px;
+    }
+    .faq-q { font-size: 15px; font-weight: 600; color: var(--ink); margin-bottom: 8px; }
+    .faq-a { font-size: 13.5px; color: var(--muted); line-height: 1.7; }
+
+    /* Contact CTA */
+    .cta-panel {
+      margin-top: 40px;
+      background: var(--surface);
+      border: 1.5px solid var(--ink-2);
+      padding: 32px 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .section[id] { scroll-margin-top: 76px; }
+
+    .footer {
+      margin-top: 56px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted-2);
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (max-width: 1040px) {
+      .page-shell { grid-template-columns: 1fr; padding: 28px 20px 80px; }
+      .side-nav { display: none; }
+    }
+
+    @media (max-width: 860px) {
+      .grid-2, .grid-3, .grid-4, .proof-strip, .faq-grid { grid-template-columns: 1fr; }
+      .hero { padding: 36px 24px 32px; }
+      .letter { padding: 28px 22px; }
+      .hero-coords { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-mark" href="#top">
+        <span class="logo-box">OC</span>
+        <span class="brand-title">OpenClub</span>
+        <span class="brand-meta">PARTNER HANDBOOK</span>
+      </a>
+      <div class="controls">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button id="lang-zh" class="active" onclick="setLang('zh')">中文</button>
+          <button id="lang-en" onclick="setLang('en')">EN</button>
+          <button id="lang-ja" onclick="setLang('ja')">日本語</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-shell">
+    <aside class="side-nav" aria-label="Page navigation">
+      <div class="side-nav-title">INDEX</div>
+      <ul class="side-nav-list">
+        <li><a href="#overview" class="active"><span class="sn">01</span><span data-i18n="nav_overview">简介</span></a></li>
+        <li><a href="#ways"><span class="sn">02</span><span data-i18n="nav_ways">合作方式</span></a></li>
+        <li><a href="#economics"><span class="sn">03</span><span data-i18n="nav_econ">收益测算</span></a></li>
+        <li><a href="#letter"><span class="sn">04</span><span data-i18n="nav_letter">公开信</span></a></li>
+        <li><a href="#process"><span class="sn">05</span><span data-i18n="nav_process">合作流程</span></a></li>
+        <li><a href="#faq"><span class="sn">06</span><span data-i18n="nav_faq">常见问题</span></a></li>
+        <li><a href="#contact"><span class="sn">→</span><span data-i18n="nav_contact">联系合作</span></a></li>
+      </ul>
+    </aside>
+
+    <main id="top" class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-coords">OPENCLUB · PARTNER EDITION</div>
+      <div class="hero-eyebrow">
+        <span class="acid-dot"></span>
+        <span data-i18n="hero_eyebrow">CLOUD PUBLISHER FOR OPEN-SOURCE AI TOOLS</span>
+      </div>
+      <h1>
+        <span class="selection-frame">
+          <span class="selection-tag">OpenClub</span>
+          <span class="handle h-tl"></span>
+          <span class="handle h-tr"></span>
+          <span class="handle h-bl"></span>
+          <span class="handle h-br"></span>
+          Reverse Everything.
+        </span>
+        <br />
+        <span data-i18n="hero_h1_sub">把优秀的开源 AI 项目，变成全世界普通人打开网页就能用的云端软件</span>
+      </h1>
+      <p class="hero-lead" data-i18n="hero_lead">
+        代码与社区 100% 归作者所有。我们兜底云端部署、多模态模型供应、海外收款风控与全球分发，按透明规则持续分享商业化收益。
+      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#ways" data-i18n="hero_btn_ways">查看 3 种合作方式 →</a>
+        <a class="btn-secondary" href="#letter" data-i18n="hero_btn_letter">阅读创始人公开信</a>
+      </div>
+    </section>
+
+    <!-- 01 WHAT IS OPENCLUB & BEHIND OPENCLUB -->
+    <section id="overview" class="section">
+      <div class="section-head">
+        <div>
+          <span class="section-num">01</span>
+          <span class="section-title" data-i18n="s1_title">什么是 OpenClub</span>
+        </div>
+        <span class="section-sub">OVERVIEW &amp; PROOF</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-label"><span class="acid-dot"></span> <span data-i18n="s1_c1_l">面向普通用户</span></div>
+          <h3 data-i18n="s1_c1_t">打开浏览器即用的开源 AI 软件</h3>
+          <p data-i18n="s1_c1_d">无需命令行、无需配本地环境、无需自备五六家海外模型 API 密钥。通过统一会员与点数体系即可使用精选的开源设计、视频、游戏与效率工具。</p>
+        </div>
+        <div class="card">
+          <div class="card-label"><span class="acid-dot"></span> <span data-i18n="s1_c2_l">面向开源创作者</span></div>
+          <h3 data-i18n="s1_c2_t">零开发负担的全球云端发行商</h3>
+          <p data-i18n="s1_c2_d">保留 100% 代码仓库与社区控制权，不要求闭源，不强制买断。OpenClub 负责云端托管、多模态算力、海外收款、防刷单与客服，按月透明分账。</p>
+        </div>
+      </div>
+
+      <div class="proof-strip">
+        <div class="proof-item">
+          <div class="proof-num">150,000+ Stars</div>
+          <div class="proof-desc" data-i18n="pf1">团队自研并运营 <a class="inline-link" href="https://open-design.ai/" target="_blank" rel="noopener">Open Design</a>、<a class="inline-link" href="https://open-design.ai/motion/" target="_blank" rel="noopener">OpenMotion</a>、<a class="inline-link" href="https://open-design.ai/open-game/" target="_blank" rel="noopener">OpenGame</a>（合计 15 万+ GitHub Stars），服务全球创作者。</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-num">Corouter Gateway</div>
+          <div class="proof-desc" data-i18n="pf2">自建全球多模态与语言模型网关，统一覆盖主流文本、图像、视频与语音模型，稳定高并发。</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-num">Global Billing Ready</div>
+          <div class="proof-desc" data-i18n="pf3">已跑通合规海外主体、Stripe 全球收款、反刷单风控与多语言客服，直接开放给伙伴共用。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 THREE PARTNERSHIP MODELS -->
+    <section id="ways" class="section">
+      <div class="section-head">
+        <div>
+          <span class="section-num">02</span>
+          <span class="section-title" data-i18n="s2_title">合作方式与收益</span>
+        </div>
+        <span class="section-sub">COLLABORATION &amp; REVENUE SHARE</span>
+      </div>
+
+      <div class="grid-3">
+        <!-- Way 1 -->
+        <div class="card">
+          <div class="card-label"><span class="acid-dot"></span> WAY 01 · GRANT</div>
+          <h3 data-i18n="w1_t">社区收录 + 算力额度资助</h3>
+          <p data-i18n="w1_for">适合活跃的开源 AI 工具、Skill、MCP 及工作流作者，零门槛起步。</p>
+          <div class="card-divider"></div>
+          <ul>
+            <li data-i18n="w1_b1">收录进 OpenClub 官方目录与 <code>awesome-open-x</code> 榜单，获得全球曝光与项目专属页</li>
+            <li data-i18n="w1_b2">挂 <code>Backed by OpenClub</code> 徽章，获批面值 <strong>$300–$1,000</strong> 标准 API 额度（覆盖 Claude / OpenAI / Gemini 及主流生图视频模型）</li>
+            <li data-i18n="w1_b3">优质项目入选月度精选与年度奖项，获得首页流量扶持</li>
+          </ul>
+        </div>
+
+        <!-- Way 2 -->
+        <div class="card card-recommended">
+          <div class="card-label"><span class="acid-dot"></span> WAY 02 · CLOUD PUBLISHING <span class="rec-tag" data-i18n="w2_rec">推荐</span></div>
+          <h3 data-i18n="w2_t">官方云版联名发行 + 持续分成</h3>
+          <p data-i18n="w2_for">适合高关注度、普通用户安装门槛高、希望零开发变现的开源项目。</p>
+          <div class="card-divider"></div>
+          <ul>
+            <li data-i18n="w2_b1">零开发上线官方云端收费版（保留原品牌署名与仓库回链），托管/支付/算力/客服全兜底</li>
+            <li data-i18n="w2_b2"><strong>净毛利 20%–35%</strong> 按月持续分成（首批标杆最高 35%）</li>
+            <li data-i18n="w2_b3">专属推荐链接拉新额外享 <strong>10%–15% 分销奖励</strong>，表现优秀叠加 1:5 联合推广补贴</li>
+          </ul>
+        </div>
+
+        <!-- Way 3 -->
+        <div class="card">
+          <div class="card-label"><span class="acid-dot"></span> WAY 03 · DISTRIBUTION</div>
+          <h3 data-i18n="w3_t">渠道分销与模型供应合作</h3>
+          <p data-i18n="w3_for">适合已有自营商业版/桌面端收费产品的开源团队，及开发者社区/KOL。</p>
+          <div class="card-divider"></div>
+          <ul>
+            <li data-i18n="w3_b1">接入 Corouter 多模态网关，享阶梯商业折扣（较官价低 <strong>15%–30%</strong>），直接降本提毛利</li>
+            <li data-i18n="w3_b2">专属分销链接为 OpenClub / Corouter 带来付费转化，享 <strong>15%–25%</strong> 持续返佣</li>
+            <li data-i18n="w3_b3">联名活动与发版推广配比 <strong>$1,000–$5,000</strong> 免费测试与用户福利额度</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 REVENUE SIMULATION & SETTLEMENT -->
+    <section id="economics" class="section">
+      <div class="section-head">
+        <div>
+          <span class="section-num">03</span>
+          <span class="section-title" data-i18n="s3_title">收益测算与结算</span>
+        </div>
+        <span class="section-sub">TRANSPARENT ECONOMICS</span>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="rt_h1">项目月活跃付费用户数</th>
+              <th data-i18n="rt_h2">预估月净毛利池</th>
+              <th data-i18n="rt_h3">作者基础分成（30%）</th>
+              <th data-i18n="rt_h4">叠加专属链接拉新奖励（按 50% 自带计）</th>
+              <th data-i18n="rt_h5">作者预估月综合被动收入</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>500</td>
+              <td>$10,000</td>
+              <td>$3,000 / mo</td>
+              <td>+$750 / mo</td>
+              <td><strong data-i18n="rt_r1">约 $3,750 / 月（年化约 $4.5 万）</strong></td>
+            </tr>
+            <tr>
+              <td>2,000</td>
+              <td>$40,000</td>
+              <td>$12,000 / mo</td>
+              <td>+$3,000 / mo</td>
+              <td><strong data-i18n="rt_r2">约 $15,000 / 月（年化约 $18 万）</strong></td>
+            </tr>
+            <tr>
+              <td>5,000</td>
+              <td>$100,000</td>
+              <td>$30,000 / mo</td>
+              <td>+$7,500 / mo</td>
+              <td><strong data-i18n="rt_r3">约 $37,500 / 月（年化约 $45 万）</strong></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="table-note" data-i18n="rt_note">
+          测算口径参考：$30/月 会员，扣除实打实的 Stripe 支付通道费与 Corouter 公开成本价模型消耗（不在算力上加价，无隐藏管理费），净毛利约 $20/人。每月 10 号前出具逐项明细对账单并打款（满 $100 起付），支持 Wise、Stripe Connect、GitHub Sponsors 企业代发及国内对公/个人结算。
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 FOUNDER LETTER (Tom's finalized exact copy) -->
+    <section id="letter" class="section">
+      <div class="section-head">
+        <div>
+          <span class="section-num">04</span>
+          <span class="section-title" data-i18n="s4_title">创始人公开信</span>
+        </div>
+        <span class="section-sub">FOUNDER'S NOTE · TOM</span>
+      </div>
+
+      <article class="letter" id="founder-letter-zh">
+        <h3>为什么我们发起 OpenClub</h3>
+        <p>过去一年，我们带队把 Open Design、OpenMotion 和 OpenGame 推向全球用户，越做越觉得有一件事很荒诞：今天靠 AI 写一个惊艳的产品越来越快，但把一个好产品真正做成一门全球生意，依然难得离谱。</p>
+        <p>把产品推向全球能踩的坑，我们几乎全踩了一遍：海外主体怎么搭、Stripe 审核和风控怎么过、多模态和语言模型 API 怎么拿到稳定低价的供应、免费试用刚开半天就被黑产脚本刷空、海外用户半夜的退款和客服谁来兜底……为了跑通这些跟产品创意毫无关系的琐事，我们交了太多时间和学费。</p>
+        <p>与此同时，我们在 GitHub 上聊了不少让人极其佩服的独立开发者和小团队。有人一个人花几天就写出几万 Star 的工具，想法和执行力都跑在最前面，但最终一分钱都没赚到，甚至每个月还在自掏腰包贴服务器和 API 账单。</p>
+        <p>后来我们几个合伙人聊到一个很简单的想法：既然我们已经花这么大代价，把全球收款与风控、多模态模型供应、云端工作台和全球分发全都跑顺了，与其只给自己用，不如开放出来，让后面的 AI 创作者少吃一遍我们吃过的苦。</p>
+        <p>这就是 OpenClub 的来历。</p>
+        <p>我们相信 <strong>Reverse Everything</strong>——很多又贵又封闭的传统软件，都值得被新一代开源创作者重做一遍。但开源不该等于“用爱发电”，极客也不该被困在命令行里。</p>
+        <p>在 OpenClub，我们坚持三件事：</p>
+        <ol>
+          <li><strong>所有权永远归你</strong>：代码继续开源，社区完全归你自己，不要求闭源，也不强制买断。</li>
+          <li><strong>商业化的琐事交给我们</strong>：你只管专注把产品和社区做到极致，云端托管、多模态算力、海外收款与风控、防刷单和客服全由我们兜底，帮你把 GitHub 仓库直接变成普通人打开网页就能用的云端软件。</li>
+          <li><strong>收益分配透明</strong>：用户付费扣掉实打实的支付和模型成本后，净毛利按清晰规则持续分给你；跑出来的优秀项目，我们还会叠加免费算力基金和流量一起推。</li>
+        </ol>
+        <p>AI 时代不应该只有几家闭源巨头吃掉所有红利。希望 OpenClub 能帮更多有才华的开源创作者跨过商业化这道墙，一起把好产品推向全世界。如果你手里有这样的项目，欢迎随时来聊。</p>
+        <div class="sig">— Tom，OpenClub 发起人</div>
+      </article>
+
+      <article class="letter" id="founder-letter-en" style="display:none;">
+        <h3>Why We Started OpenClub</h3>
+        <p>Over the past year, scaling Open Design, OpenMotion, and OpenGame globally made one thing painfully clear: building an impressive product with AI is faster than ever, yet turning it into a real global business is still ridiculously hard.</p>
+        <p>We hit nearly every wall along the way: setting up cross-border entities, getting through Stripe reviews without getting frozen, securing reliable, well-priced LLM and multimodal APIs, watching bots drain a free trial in half a day, and fielding refund requests and support tickets at 3 a.m. We spent way too much time and money just getting the plumbing right—none of which had anything to do with the product itself.</p>
+        <p>At the same time, we've talked to dozens of remarkable solo builders and tiny teams on GitHub. Some shipped tools that hit tens of thousands of stars in a matter of days—way ahead of the curve on both ideas and execution—yet made $0, often paying server and API bills out of pocket every month.</p>
+        <p>So a few of us had a simple thought: since we've already paid the price to get global billing, fraud protection, multimodal model supply, cloud workspaces, and global distribution working smoothly, why keep it only to ourselves? Why not open it up so the next wave of AI builders doesn't have to go through the same grind?</p>
+        <p>That's how OpenClub started.</p>
+        <p>We believe in <strong>Reverse Everything</strong>—a lot of expensive, closed software deserves to be rebuilt by a new generation of open-source builders. But building in the open shouldn't mean working for free, and great tools shouldn't stay trapped in the command line.</p>
+        <p>At OpenClub, we stick to three things:</p>
+        <ol>
+          <li><strong>You keep full ownership.</strong> Your code stays open source, and your community stays completely yours. No closed-source lock-in, no forced buyouts.</li>
+          <li><strong>We handle the business overhead.</strong> You focus on making the product and community great. Cloud hosting, multimodal models, global billing, tax, anti-abuse, and support are all on us—turning your GitHub repo into a cloud app anyone can open in a browser.</li>
+          <li><strong>Transparent revenue share.</strong> After actual payment and model costs, net profit is shared back with you every month. For breakout projects, we also add free compute grants and distribution to help grow it together.</li>
+        </ol>
+        <p>The AI era shouldn't belong only to a handful of closed-source giants. We hope OpenClub helps more talented open-source builders get past the commercialization wall and bring great software to the world. If you're building something like this, come talk to us anytime.</p>
+        <div class="sig">— Tom, Founder of OpenClub</div>
+      </article>
+
+      <article class="letter" id="founder-letter-ja" style="display:none;">
+        <h3>なぜ OpenClub を立ち上げたのか</h3>
+        <p>この1年、Open Design・OpenMotion・OpenGame を世界中のユーザーに届ける中で、ある矛盾を痛感しました。AI のおかげで驚くようなプロダクトを素早く作れる時代になったのに、それをグローバルなビジネスとして成り立たせるハードルは、驚くほど高いままなのです。</p>
+        <p>グローバル展開で踏みうる落とし穴は、ほぼすべて経験しました。海外法人の設立、Stripe 審査やアカウント凍結への対応、LLM・マルチモーダル API の安定した調達、無料トライアルを開放した半日でボットにクレジットを使い切られる問題、深夜に届く海外ユーザーからの返金やサポート対応……。プロダクトの本質とは無関係なこうした実務を整えるだけで、膨大な時間とコストを費やしてきました。</p>
+        <p>同じ頃、GitHub 上で心から尊敬できる個人開発者や小規模チームと数多く出会いました。数日で数万スターを集めるような、アイデアも実装力も頭一つ抜けたツールを作りながら、収益はゼロ、むしろ毎月サーバー代や API 費用を自腹で払い続けている人がほとんどだったのです。</p>
+        <p>そこで私たち共同創業者で話し合い、シンプルな結論に至りました。すでに大きなコストをかけて整えたグローバル決済・不正対策・マルチモーダルモデル供給・クラウド基盤・海外展開の仕組みを、自社だけで抱え込む必要はない。後に続く AI 開発者に開放して、同じ苦労を繰り返さずに済むようにしよう——それが OpenClub の始まりです。</p>
+        <p>私たちは <strong>Reverse Everything</strong> を信じています。高価で閉鎖的な従来のソフトウェアの多くは、新しい世代のオープンソース開発者によって作り直される価値がある。それでも、オープンソースが「善意やボランティア頼み」であってはなりませんし、優れたツールがコマンドラインの中だけに閉じこもっている必要もありません。</p>
+        <p>OpenClub が約束するのは、次の3つです。</p>
+        <ol>
+          <li><strong>所有権はいつまでもあなたのもの</strong>：コードはオープンソースのまま、コミュニティもすべて作者のもの。クローズド化や買い取りを強制することはありません。</li>
+          <li><strong>マネタイズ周りの実務はすべてお任せ</strong>：プロダクトとコミュニティを磨き上げることに集中してください。クラウド運用、マルチモーダルモデル供給、グローバル決済・税務、ボット対策、サポートまで私たちが引き受け、GitHub リポジトリを誰でもブラウザから使えるクラウドアプリにします。</li>
+          <li><strong>透明性の高い収益分配</strong>：実際の決済手数料とモデル原価を差し引いた純利益を、明確なルールで毎月継続してお支払いします。手応えのあるプロジェクトには、無料クレジット支援やプロモーションも加えて一緒に伸ばしていきます。</li>
+        </ol>
+        <p>AI 時代の果実を、一部のクローズドな巨大企業だけが独占するべきではありません。才能あるオープンソース開発者が商業化の壁を越え、優れたプロダクトを世界へ届ける力になれたら嬉しいです。そんなプロジェクトをお持ちなら、いつでも気軽に声をかけてください。</p>
+        <div class="sig">— Tom（OpenClub ファウンダー）</div>
+      </article>
+    </section>
+
+    <!-- 05 4-STEP ONBOARDING -->
+    <section id="process" class="section">
+      <div class="section-head">
+        <div>
+          <span class="section-num">05</span>
+          <span class="section-title" data-i18n="s5_title">合作流程</span>
+        </div>
+        <span class="section-sub">FROM REPO TO CLOUD IN DAYS</span>
+      </div>
+
+      <div class="grid-4">
+        <div class="step-card">
+          <div class="step-num"><span class="acid-dot"></span> STEP 01</div>
+          <h4 data-i18n="st1_t">15 分钟快速沟通</h4>
+          <p data-i18n="st1_d">提交你的 GitHub 仓库或预约 15 分钟通话，确认最适合的合作方式（1 / 2 / 3）。</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num"><span class="acid-dot"></span> STEP 02</div>
+          <h4 data-i18n="st2_t">48 小时体验云端 Demo</h4>
+          <p data-i18n="st2_d">如选合作方式 2，我们先做出可点击的云端 Demo 给你确认体验与署名展示，满意再推进。</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num"><span class="acid-dot"></span> STEP 03</div>
+          <h4 data-i18n="st3_t">签署 2 页精简协议</h4>
+          <p data-i18n="st3_d">明确分成比例、结算周期与双方权责，不涉及排他协议，也不涉及仓库版权归属。</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num"><span class="acid-dot"></span> STEP 04</div>
+          <h4 data-i18n="st4_t">联合上线按月分账</h4>
+          <p data-i18n="st4_d">在 README 挂上官方云版或徽章入口，同步发版推广，每月透明对账收款。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 FAQ -->
+    <section id="faq" class="section">
+      <div class="section-head">
+        <div>
+          <span class="section-num">06</span>
+          <span class="section-title" data-i18n="s6_title">常见问题</span>
+        </div>
+        <span class="section-sub">FREQUENTLY ASKED QUESTIONS</span>
+      </div>
+
+      <div class="faq-grid">
+        <div class="faq-item">
+          <div class="faq-q" data-i18n="q1">1. 会要求我闭源，或者拿走仓库版权吗？</div>
+          <div class="faq-a" data-i18n="a1">不会。代码继续保持开源，GitHub 仓库、社区和品牌 100% 归作者所有，不强制闭源，也不强制买断。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" data-i18n="q2">2. 上线后怎么一起推广和获取付费用户？</div>
+          <div class="faq-a" data-i18n="a2">除了原仓库 README 的官方云版入口，OpenClub 会提供站内首页推荐、跨工具会员交叉曝光与月度精选榜单；表现优秀的项目还可申请 1:5 联合推广补贴（MDF）。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" data-i18n="q3">3. 我需要写多少适配代码？客服和运维谁管？</div>
+          <div class="faq-a" data-i18n="a3">几乎零开发投入。云端页面显眼保留原项目署名与 GitHub 回链；部署、登录支付、模型路由、防刷单及云端工单全由 OpenClub 兜底消化，不倒灌至作者的 GitHub Issues。默认锁定稳定版运行，有大版本更新时随时同步升级。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" data-i18n="q4">4. 我已有桌面端、收费版或其他模型赞助商，冲突吗？</div>
+          <div class="faq-a" data-i18n="a4">完全不排他、不冲突。现有业务和赞助商照常保留，OpenClub 帮你承接不会装本地环境的网页端纯增量用户。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" data-i18n="q5">5. 什么样的开源项目最适合立刻接入？</div>
+          <div class="faq-a" data-i18n="a5">覆盖设计、视频、游戏、PPT/图表、效率或 Agent 工作流；采用 MIT / Apache-2.0 等商业友好协议（或可单独授权）；普通用户本地部署门槛高。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" data-i18n="q6">6. 怎么确认每个月的数据和分成是真实的？</div>
+          <div class="faq-a" data-i18n="a6">每月提供明细对账单（含独立 UTM 来源、付费用户数、真实模型成本与净分成），后续开放作者自助数据看板实时查询。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 CONTACT CTA -->
+    <section id="contact" class="cta-panel">
+      <div>
+        <div class="card-label" style="margin-bottom:6px;"><span class="acid-dot"></span> GET STARTED</div>
+        <h3 style="font-size:20px; margin-bottom:6px;" data-i18n="end_t">带你的开源 AI 项目来聊聊</h3>
+        <p style="font-size:14px; color:var(--muted);" data-i18n="end_d">提交你的 GitHub 仓库，最快 48 小时内拿到云端体验 Demo 或免费多模态额度支持。</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn-primary" href="mailto:joy@opendesign.ai?subject=OpenClub%20Partnership" data-i18n="end_b1">提交仓库 / 联系合作 →</a>
+        <a class="contact-email" href="mailto:joy@opendesign.ai">joy@opendesign.ai</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>OPENCLUB · REVERSE EVERYTHING</span>
+      <span>KEEP THE CODE OPEN. LEAVE THE LAST MILE TO US.</span>
+    </footer>
+    </main>
+  </div>
+
+  <script>
+    let currentLang = 'zh';
+
+    const dict = {
+      zh: {
+        nav_overview: '简介',
+        nav_ways: '合作方式',
+        nav_econ: '收益测算',
+        nav_letter: '公开信',
+        nav_process: '合作流程',
+        nav_faq: '常见问题',
+        nav_contact: '联系合作',
+        hero_eyebrow: 'CLOUD PUBLISHER FOR OPEN-SOURCE AI TOOLS',
+        hero_h1_sub: '把优秀的开源 AI 项目，变成全世界普通人打开网页就能用的云端软件',
+        hero_lead: '代码与社区 100% 归作者所有。我们兜底云端部署、多模态模型供应、海外收款风控与全球分发，按透明规则持续分享商业化收益。',
+        hero_btn_ways: '查看 3 种合作方式 →',
+        hero_btn_letter: '阅读创始人公开信',
+        s1_title: '什么是 OpenClub',
+        s1_c1_l: '面向普通用户',
+        s1_c1_t: '打开浏览器即用的开源 AI 软件',
+        s1_c1_d: '无需命令行、无需配本地环境、无需自备五六家海外模型 API 密钥。通过统一会员与点数体系即可使用精选的开源设计、视频、游戏与效率工具。',
+        s1_c2_l: '面向开源创作者',
+        s1_c2_t: '零开发负担的全球云端发行商',
+        s1_c2_d: '保留 100% 代码仓库与社区控制权，不要求闭源，不强制买断。OpenClub 负责云端托管、多模态算力、海外收款、防刷单与客服，按月透明分账。',
+        pf1: '团队自研并运营 <a class="inline-link" href="https://open-design.ai/" target="_blank" rel="noopener">Open Design</a>、<a class="inline-link" href="https://open-design.ai/motion/" target="_blank" rel="noopener">OpenMotion</a>、<a class="inline-link" href="https://open-design.ai/open-game/" target="_blank" rel="noopener">OpenGame</a>（合计 15 万+ GitHub Stars），服务全球创作者。',
+        pf2: '自建全球多模态与语言模型网关，统一覆盖主流文本、图像、视频与语音模型，稳定高并发。',
+        pf3: '已跑通合规海外主体、Stripe 全球收款、反刷单风控与多语言客服，直接开放给伙伴共用。',
+        s2_title: '合作方式与收益',
+        w1_t: '社区收录 + 算力额度资助',
+        w1_for: '适合活跃的开源 AI 工具、Skill、MCP 及工作流作者，零门槛起步。',
+        w1_b1: '收录进 OpenClub 官方目录与 <code>awesome-open-x</code> 榜单，获得全球曝光与项目专属页',
+        w1_b2: '挂 <code>Backed by OpenClub</code> 徽章，获批面值 <strong>$300–$1,000</strong> 标准 API 额度（覆盖 Claude / OpenAI / Gemini 及主流生图视频模型）',
+        w1_b3: '优质项目入选月度精选与年度奖项，获得首页流量扶持',
+        w2_rec: '推荐',
+        w2_t: '官方云版联名发行 + 持续分成',
+        w2_for: '适合高关注度、普通用户安装门槛高、希望零开发变现的开源项目。',
+        w2_b1: '零开发上线官方云端收费版（保留原品牌署名与仓库回链），托管/支付/算力/客服全兜底',
+        w2_b2: '<strong>净毛利 20%–35%</strong> 按月持续分成（首批标杆最高 35%）',
+        w2_b3: '专属推荐链接拉新额外享 <strong>10%–15% 分销奖励</strong>，表现优秀叠加 1:5 联合推广补贴',
+        w3_t: '渠道分销与模型供应合作',
+        w3_for: '适合已有自营商业版/桌面端收费产品的开源团队，及开发者社区/KOL。',
+        w3_b1: '接入 Corouter 多模态网关，享阶梯商业折扣（较官价低 <strong>15%–30%</strong>），直接降本提毛利',
+        w3_b2: '专属分销链接为 OpenClub / Corouter 带来付费转化，享 <strong>15%–25%</strong> 持续返佣',
+        w3_b3: '联名活动与发版推广配比 <strong>$1,000–$5,000</strong> 免费测试与用户福利额度',
+        s3_title: '收益测算与结算',
+        rt_h1: '项目月活跃付费用户数',
+        rt_h2: '预估月净毛利池',
+        rt_h3: '作者基础分成（30%）',
+        rt_h4: '叠加专属链接拉新奖励（按 50% 自带计）',
+        rt_h5: '作者预估月综合被动收入',
+        rt_r1: '约 $3,750 / 月（年化约 $4.5 万）',
+        rt_r2: '约 $15,000 / 月（年化约 $18 万）',
+        rt_r3: '约 $37,500 / 月（年化约 $45 万）',
+        rt_note: '测算口径参考：$30/月 会员，扣除实打实的 Stripe 支付通道费与 Corouter 公开成本价模型消耗（不在算力上加价，无隐藏管理费），净毛利约 $20/人。每月 10 号前出具逐项明细对账单并打款（满 $100 起付），支持 Wise、Stripe Connect、GitHub Sponsors 企业代发及国内对公/个人结算。',
+        s4_title: '创始人公开信',
+        s5_title: '合作流程',
+        st1_t: '15 分钟快速沟通',
+        st1_d: '提交你的 GitHub 仓库或预约 15 分钟通话，确认最适合的合作方式（1 / 2 / 3）。',
+        st2_t: '48 小时体验云端 Demo',
+        st2_d: '如选合作方式 2，我们先做出可点击的云端 Demo 给你确认体验与署名展示，满意再推进。',
+        st3_t: '签署 2 页精简协议',
+        st3_d: '明确分成比例、结算周期与双方权责，不涉及排他协议，也不涉及仓库版权归属。',
+        st4_t: '联合上线按月分账',
+        st4_d: '在 README 挂上官方云版或徽章入口，同步发版推广，每月透明对账收款。',
+        s6_title: '常见问题',
+        q1: '1. 会要求我闭源，或者拿走仓库版权吗？',
+        a1: '不会。代码继续保持开源，GitHub 仓库、社区和品牌 100% 归作者所有，不强制闭源，也不强制买断。',
+        q2: '2. 上线后怎么一起推广和获取付费用户？',
+        a2: '除了原仓库 README 的官方云版入口，OpenClub 会提供站内首页推荐、跨工具会员交叉曝光与月度精选榜单；表现优秀的项目还可申请 1:5 联合推广补贴（MDF）。',
+        q3: '3. 我需要写多少适配代码？客服和运维谁管？',
+        a3: '几乎零开发投入。云端页面显眼保留原项目署名与 GitHub 回链；部署、登录支付、模型路由、防刷单及云端工单全由 OpenClub 兜底消化，不倒灌至作者的 GitHub Issues。默认锁定稳定版运行，有大版本更新时随时同步升级。',
+        q4: '4. 我已有桌面端、收费版或其他模型赞助商，冲突吗？',
+        a4: '完全不排他、不冲突。现有业务和赞助商照常保留，OpenClub 帮你承接不会装本地环境的网页端纯增量用户。',
+        q5: '5. 什么样的开源项目最适合立刻接入？',
+        a5: '覆盖设计、视频、游戏、PPT/图表、效率或 Agent 工作流；采用 MIT / Apache-2.0 等商业友好协议（或可单独授权）；普通用户本地部署门槛高。',
+        q6: '6. 怎么确认每个月的数据和分成是真实的？',
+        a6: '每月提供明细对账单（含独立 UTM 来源、付费用户数、真实模型成本与净分成），后续开放作者自助数据看板实时查询。',
+        end_t: '带你的开源 AI 项目来聊聊',
+        end_d: '提交你的 GitHub 仓库，最快 48 小时内拿到云端体验 Demo 或免费多模态额度支持。',
+        end_b1: '提交仓库 / 联系合作 →'
+      },
+      en: {
+        nav_overview: 'Overview',
+        nav_ways: 'Partnership',
+        nav_econ: 'Economics',
+        nav_letter: 'Founder Note',
+        nav_process: 'Process',
+        nav_faq: 'FAQ',
+        nav_contact: 'Contact',
+        hero_eyebrow: 'CLOUD PUBLISHER FOR OPEN-SOURCE AI TOOLS',
+        hero_h1_sub: 'Turn Open-Source AI Repos Into Cloud Apps Anyone Can Use',
+        hero_lead: 'You keep 100% ownership of your code and community. We handle cloud hosting, multimodal models, global billing, and distribution—sharing net profit transparently.',
+        hero_btn_ways: 'See 3 Ways to Partner →',
+        hero_btn_letter: 'Read Founder’s Note',
+        s1_title: 'What is OpenClub',
+        s1_c1_l: 'FOR EVERYDAY USERS',
+        s1_c1_t: 'Browser-Ready Open-Source AI Apps',
+        s1_c1_d: 'No terminal setup, no local dependencies, no juggling five API keys. One unified membership and credit wallet across curated open-source design, video, game, and workflow tools.',
+        s1_c2_l: 'FOR OPEN-SOURCE BUILDERS',
+        s1_c2_t: 'Zero-Dev Global Cloud Publisher',
+        s1_c2_d: 'Keep 100% ownership of your repository and community. No closed-source lock-in, no forced buyouts. OpenClub handles hosting, multimodal models, billing, anti-abuse, and support with transparent monthly payouts.',
+        pf1: 'Built by the team behind <a class="inline-link" href="https://open-design.ai/" target="_blank" rel="noopener">Open Design</a>, <a class="inline-link" href="https://open-design.ai/motion/" target="_blank" rel="noopener">OpenMotion</a>, and <a class="inline-link" href="https://open-design.ai/open-game/" target="_blank" rel="noopener">OpenGame</a> (150k+ GitHub Stars combined) serving global creators.',
+        pf2: 'Unified Corouter gateway covering top LLM, image, video, and audio models with high-concurrency stability.',
+        pf3: 'Global billing, tax compliance, Stripe payments, anti-abuse, and multilingual support—already built and battle-tested.',
+        s2_title: 'Ways to Partner',
+        w1_t: 'Directory Listing + Compute Grant',
+        w1_for: 'Zero-friction start for active open-source AI tools, Skills, MCPs, and workflows.',
+        w1_b1: 'Featured in the OpenClub directory & <code>awesome-open-x</code> list with a dedicated project page',
+        w1_b2: 'Add the <code>Backed by OpenClub</code> badge to unlock <strong>$300–$1,000</strong> in standard API credits (Claude, OpenAI, Gemini, plus leading image &amp; video models)',
+        w1_b3: 'Eligible for monthly spotlights, community awards, and homepage featuring',
+        w2_rec: 'RECOMMENDED',
+        w2_t: 'Official Cloud Publishing + RevShare',
+        w2_for: 'For popular repos where non-technical users get stuck on local setup or API keys.',
+        w2_b1: 'Zero-dev official cloud app with your branding & repo link; hosting, billing, models, and support all on us',
+        w2_b2: '<strong>20%–35% recurring net profit share</strong> paid monthly (up to 35% for early flagship partners)',
+        w2_b3: 'Extra <strong>10%–15% referral bonus</strong> from your UTM links + 1:5 co-marketing match for breakout apps',
+        w3_t: 'Distribution & Model Supply Partner',
+        w3_for: 'For open-source teams with existing paid or desktop products, as well as dev communities and creators.',
+        w3_b1: 'Plug into Corouter gateway for <strong>15%–30% lower model costs</strong> than list price, lifting your margins',
+        w3_b2: 'Earn <strong>15%–25% recurring commission</strong> on paid conversions referred to OpenClub or Corouter',
+        w3_b3: 'Joint launch campaigns backed by <strong>$1,000–$5,000</strong> in free test & user giveaway credits',
+        s3_title: 'Payout Examples & Settlement',
+        rt_h1: 'Monthly Paid Users',
+        rt_h2: 'Est. Net Profit Pool',
+        rt_h3: 'Base RevShare (30%)',
+        rt_h4: 'Referral Bonus (50% via Builder Link)',
+        rt_h5: 'Est. Monthly Builder Payout',
+        rt_r1: '~$3,750 / mo (~$45k / yr)',
+        rt_r2: '~$15,000 / mo (~$180k / yr)',
+        rt_r3: '~$37,500 / mo (~$450k / yr)',
+        rt_note: 'Based on a $30/mo plan with ~$20 net profit after actual Stripe fees and Corouter published at-cost model pricing (zero markup on compute, zero hidden platform fees). Itemized statements and payouts are issued by the 10th of each month ($100 minimum payout) via Wise, Stripe Connect, GitHub Sponsors, or bank transfer.',
+        s4_title: 'Founder’s Note',
+        s5_title: 'Onboarding Flow',
+        st1_t: '15-Min Intro Call',
+        st1_d: 'Share your GitHub repo or book a quick call to pick the best fit (Way 1, 2, or 3).',
+        st2_t: '48-Hour Live Cloud Demo',
+        st2_d: 'For Way 2, we build a clickable cloud demo first so you can review UX and attribution before committing.',
+        st3_t: '2-Page Simple Agreement',
+        st3_d: 'Clear rev-share terms, payout schedule, and mutual responsibilities—non-exclusive, and you keep 100% of your repo’s copyright.',
+        st4_t: 'Launch & Monthly Payouts',
+        st4_d: 'Add the cloud button or badge to your README, co-announce the launch, and get paid transparently every month.',
+        s6_title: 'FAQ',
+        q1: '1. Will you ask me to close-source my repo or take ownership?',
+        a1: 'Never. Your code stays open source, and your repo, brand, and community remain 100% yours. No forced buyouts.',
+        q2: '2. How do we promote the cloud version and grow paid users together?',
+        a2: 'Beyond your README cloud button, OpenClub provides homepage featuring, cross-tool member exposure, and monthly picks. Top performers can also apply for a 1:5 co-marketing match (MDF).',
+        q3: '3. How much engineering work do I need to do?',
+        a3: 'Almost zero. Your cloud app prominently displays your branding and GitHub repo link. OpenClub handles hosting, auth, billing, model routing, anti-abuse, and cloud support tickets—so end-user support never floods your GitHub Issues. We run on a pinned stable release and upgrade whenever you ship a major version.',
+        q4: '4. What if I already have a desktop app, paid plan, or model sponsor?',
+        a4: 'Completely non-exclusive. Keep your existing business and sponsors—we help you capture non-technical web users who otherwise drop off.',
+        q5: '5. Which repos are the best fit right now?',
+        a5: 'Design, video, game, slide/diagram, productivity, or agent workflows under MIT / Apache-2.0 (or author-authorized) with high local setup friction.',
+        q6: '6. How do I verify monthly revenue and usage?',
+        a6: 'We send itemized monthly statements (UTM attribution, paid users, actual model costs, net share), with a self-serve Creator Dashboard rolling out next.',
+        end_t: 'Bring Your Open-Source AI Project to OpenClub',
+        end_d: 'Share your GitHub repo to get a live cloud demo in 48 hours or apply for free multimodal credits.',
+        end_b1: 'Submit Repo / Contact Us →'
+      },
+      ja: {
+        nav_overview: '概要',
+        nav_ways: '提携プラン',
+        nav_econ: '収益試算',
+        nav_letter: '代表メッセージ',
+        nav_process: '導入フロー',
+        nav_faq: 'よくある質問',
+        nav_contact: 'お問い合わせ',
+        hero_eyebrow: 'CLOUD PUBLISHER FOR OPEN-SOURCE AI TOOLS',
+        hero_h1_sub: '優れたオープンソース AI を、誰でもブラウザですぐ使えるクラウドアプリに',
+        hero_lead: 'コードとコミュニティの所有権は 100% 作者のもの。クラウド運用・マルチモーダルモデル供給・グローバル決済・不正対策・海外展開を私たちが引き受け、純利益を透明なルールで継続的にお支払いします。',
+        hero_btn_ways: '3つの提携プランを見る →',
+        hero_btn_letter: '代表メッセージを読む',
+        s1_title: 'OpenClub とは',
+        s1_c1_l: '一般ユーザー向け',
+        s1_c1_t: 'ブラウザを開くだけですぐ使える OSS AI ツール',
+        s1_c1_d: 'コマンドライン操作も環境構築も、複数の海外 API キー取得も不要。ひとつの会員プランと共通クレジットで、厳選されたデザイン・動画・ゲーム・業務効率化ツールを利用できます。',
+        s1_c2_l: 'OSS 開発者向け',
+        s1_c2_t: '追加開発なしで世界展開できるクラウド配信基盤',
+        s1_c2_d: 'リポジトリとコミュニティの権利は 100% そのまま。クローズド化や買い取りの強制はありません。ホスティング・モデル供給・決済・ボット対策・サポートを丸ごと任せ、毎月透明に収益を受け取れます。',
+        pf1: '<a class="inline-link" href="https://open-design.ai/" target="_blank" rel="noopener">Open Design</a>・<a class="inline-link" href="https://open-design.ai/motion/" target="_blank" rel="noopener">OpenMotion</a>・<a class="inline-link" href="https://open-design.ai/open-game/" target="_blank" rel="noopener">OpenGame</a>（合計 15万+ GitHub Stars）を自社開発・運営し、世界中のクリエイターに提供。',
+        pf2: '自社構築のマルチモーダル・LLM ゲートウェイ「Corouter」で主要モデルを一元提供し、高負荷でも安定稼働。',
+        pf3: 'すでに自社プロダクトで運用実績のあるグローバル決済（Stripe）・税務対応・不正対策・多言語サポートをそのまま利用できます。',
+        s2_title: '提携プランと収益モデル',
+        w1_t: 'ディレクトリ掲載 + 無料クレジット支援',
+        w1_for: 'アクティブな OSS AI ツール・Skill・MCP・ワークフロー開発者向け。負担ゼロで始められます。',
+        w1_b1: 'OpenClub 公式ディレクトリおよび <code>awesome-open-x</code> に掲載し、専用ページで世界中のユーザーに紹介',
+        w1_b2: '<code>Backed by OpenClub</code> バッジを掲載すると <strong>$300〜$1,000</strong> 相当の標準 API 利用枠を付与（Claude / OpenAI / Gemini・主要画像/動画モデル対応）',
+        w1_b3: '優秀プロジェクトは月間ピックアップ・年間アワードに選出し、トップページで優先紹介',
+        w2_rec: 'おすすめ',
+        w2_t: '公式クラウド版の共同展開 + 継続レベニューシェア',
+        w2_for: '注目度が高い一方、一般ユーザーには環境構築のハードルが高いプロジェクトに最適。',
+        w2_b1: '追加開発ゼロで公式クラウド版を公開（オリジナル名義・GitHub リンクを明記）。運用・決済・モデル・サポートはすべてお任せ',
+        w2_b2: '<strong>純利益の 20%〜35%</strong> を毎月継続してお支払い（初期パートナーは最大 35%）',
+        w2_b3: '専用リンク経由の新規課金には <strong>+10%〜15% の紹介報酬</strong>を加算。成長が見込めるプロジェクトには 1:5 の共同プロモーション支援も用意しています',
+        w3_t: 'ディストリビューション & モデル供給パートナー',
+        w3_for: 'すでに有料版・デスクトップ版を展開中の OSS チームや、開発者コミュニティ・発信者向け。',
+        w3_b1: 'Corouter ゲートウェイ導入でモデル利用料を定価より <strong>15%〜30% 抑え</strong>、自社プロダクトの利益率を改善',
+        w3_b2: '専用リンク経由で OpenClub / Corouter の有料プラン登録が発生するたび <strong>15%〜25%</strong> を継続還元',
+        w3_b3: 'リリース企画や共同イベント向けに <strong>$1,000〜$5,000</strong> 相当のテスト・ユーザー配布クレジットを支援',
+        s3_title: '収益試算と精算ルール',
+        rt_h1: '月間有料ユーザー数',
+        rt_h2: '月間純利益（目安）',
+        rt_h3: '基本レベニューシェア（30%）',
+        rt_h4: '紹介報酬加算（50% 作者経由想定）',
+        rt_h5: '作者の想定月間収益',
+        rt_r1: '約 $3,750 / 月（年間 約 $45,000）',
+        rt_r2: '約 $15,000 / 月（年間 約 $180,000）',
+        rt_r3: '約 $37,500 / 月（年間 約 $450,000）',
+        rt_note: '試算前提：月額 $30 プランから実費の Stripe 手数料と Corouter 公開原価でのモデル利用料のみを差し引き、純利益約 $20/人（モデル原価への上乗せ・隠れた手数料は一切ありません）。毎月10日までに明細レポート発行・お支払い（最低振込額 $100〜）、Wise・Stripe Connect・GitHub Sponsors・銀行振込に対応します。',
+        s4_title: '代表からのメッセージ',
+        s5_title: '提携開始までの流れ',
+        st1_t: '15分のオンライン相談',
+        st1_d: 'GitHub リポジトリをご共有いただくか、15分の通話で最適な提携プラン（Way 1 / 2 / 3）をすり合わせます。',
+        st2_t: '48時間以内にクラウドデモを確認',
+        st2_d: 'Way 2 の場合、まずは実際に動くクラウド版デモをこちらで構築。体験とクレジット表記をご確認いただいてから進行します。',
+        st3_t: '2ページのシンプルな合意書',
+        st3_d: '分配率・支払サイクル・双方の役割を明記。独占条項はなく、リポジトリの著作権にも一切関与しません。',
+        st4_t: '共同リリース・毎月精算',
+        st4_d: 'README にクラウド版ボタンやバッジを設置し、共同告知で公開。毎月明細付きで透明にお支払いします。',
+        s6_title: 'よくある質問',
+        q1: '1. クローズドソース化や著作権の譲渡を求められますか？',
+        a1: '一切ありません。コードはオープンソースのまま、GitHub リポジトリ・ブランド・コミュニティは 100% 作者の所有です。',
+        q2: '2. 公開後はどのように共同プロモーションや集客を行いますか？',
+        a2: 'README からの導線に加え、OpenClub トップページ掲載・他ツール会員へのクロス紹介・月間ピックアップでユーザーを届けます。好調なプロジェクトは 1:5 の共同プロモーション支援（MDF）も申請可能です。',
+        q3: '3. こちらで必要な開発工数は？運用やサポートは誰が担当しますか？',
+        a3: 'ほぼゼロです。クラウド版にはオリジナル名義と GitHub リンクを明記し、構築・認証・課金・モデルルーティング・ボット対策・ユーザーサポートはすべて OpenClub 側で対応するため、一般ユーザーの問い合わせが GitHub Issues に殺到することはありません。安定版を固定運用し、メジャーアップデート時に随時追従します。',
+        q4: '4. すでにデスクトップ版や有料プラン、他社スポンサーがありますが競合しませんか？',
+        a4: '非独占のためまったく問題ありません。既存ビジネスやスポンサーはそのまま維持しつつ、ローカル導入で離脱していた非エンジニア層を新たな収益源として上乗せできます。',
+        q5: '5. どのような OSS プロジェクトが最も相性が良いですか？',
+        a5: 'デザイン・動画・ゲーム・資料/図解・生産性・Agent ワークフロー領域で、MIT / Apache-2.0 等の商用利用可能なライセンス（または個別許諾）を採用し、ローカル環境構築のハードルが高いプロジェクトが最適です。',
+        q6: '6. 毎月の売上や利用実績はどう確認できますか？',
+        a6: '毎月、UTM 経路別データ・有料ユーザー数・実モデル原価・純分配額を記載した明細をお送りします。リアルタイムで確認できるクリエイター向けダッシュボードも順次公開予定です。',
+        end_t: 'あなたの OSS AI プロジェクトを一緒に世界へ',
+        end_d: 'GitHub リポジトリをご共有いただければ、最短 48 時間でクラウドデモまたは無料クレジットをご案内します。',
+        end_b1: 'リポジトリを共有・相談する →'
+      }
+    };
+
+    function setLang(lang, syncUrl = true) {
+      if (!dict[lang]) return;
+      currentLang = lang;
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : (lang === 'ja' ? 'ja' : 'en');
+      ['zh', 'en', 'ja'].forEach(code => {
+        const btn = document.getElementById('lang-' + code);
+        if (btn) btn.classList.toggle('active', code === lang);
+        const letter = document.getElementById('founder-letter-' + code);
+        if (letter) letter.style.display = code === lang ? 'block' : 'none';
+      });
+      const d = dict[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (d[key]) el.innerHTML = d[key];
+      });
+      if (syncUrl && window.history && window.history.replaceState) {
+        const url = new URL(window.location.href);
+        url.searchParams.set('lang', lang);
+        window.history.replaceState({}, '', url.toString());
+      }
+    }
+
+    // Read ?lang=en / ?lang=ja / ?lang=zh on initial load
+    const initialLang = new URLSearchParams(window.location.search).get('lang');
+    if (initialLang && dict[initialLang]) {
+      setLang(initialLang, false);
+    }
+
+    // Lightweight scroll-spy for left mini-nav
+    const navLinks = Array.from(document.querySelectorAll('.side-nav-list a'));
+    const sections = navLinks
+      .map(link => document.querySelector(link.getAttribute('href')))
+      .filter(Boolean);
+
+    function updateActiveNav() {
+      const scrollY = window.scrollY + 140;
+      let currentId = sections[0]?.id;
+      for (const sec of sections) {
+        if (sec.offsetTop <= scrollY) currentId = sec.id;
+      }
+      if ((window.innerHeight + window.scrollY) >= document.body.offsetHeight - 40) {
+        currentId = sections[sections.length - 1]?.id;
+      }
+      navLinks.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
+      });
+    }
+
+    window.addEventListener('scroll', updateActiveNav, { passive: true });
+    updateActiveNav();
+  </script>
+</body>
+</html>
